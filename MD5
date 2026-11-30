@@ -1,6 +1,6 @@
-e8e4ac237c97944c2fc9a6a750e6ea6b *DESCRIPTION
+54bb2709ae23116a4c7c2cfac82d2573 *DESCRIPTION
 320d30389724b81df158ea011c72a250 *NAMESPACE
-e4535e554338107997e861910faf8004 *NEWS.md
+a1014e21b178141d323f3da2d3dba1dd *NEWS.md
 4e29b2ef56ea9d52eca56b1f78599d99 *R/addFilename.R
 6df43620b11d85b44d13bf0d3be18150 *R/alignSpCols.R
 9099554b47f8eaf5ba3262bb9737b511 *R/assignClasses.R
@@ -44,7 +44,7 @@ d7c1214f27a079859ac02f1a2a7aba92 *R/getTimeIndex.R
 8860fa56f660542ce74ecf459fd308a0 *R/getVariables.R
 650bf5ba9ba98fef587d1d361a225b8b *R/getVariablesEddy.R
 2c68abc4445eb85570593ae15b9d6be0 *R/getVarsEddy.R
-337e06fdd9cc078d15225803f4e67208 *R/getZipUrls.R
+2539d41329b44730fb9c7dbd5d7010ad *R/getZipUrls.R
 b34cea386c0616f4f233cc94958c81b6 *R/listFilesInZip.R
 887b4f83412203d9775a7f8cbe8e79ff *R/listZipfiles.R
 4b03d9a22516fd9c806857c4d4ecb987 *R/loadByProduct.R
@@ -77,7 +77,7 @@ c9ca173c909ace9c1c28c99b395a5f76 *R/tokenDate.R
 7bc9509707b803d34a7f990a05c6a408 *R/unzipZipfileParallel.R
 e9619f3bd5e017f65b4b176833b279db *R/zipsByProduct.R
 319f416fe4db5b81156794ee584ebd8b *R/zipsByURI.R
-d657de48e30caf92507a8cd06af43877 *README.md
+7704418a3e9aa94a94f6ff812cdc5f67 *README.md
 7166abbd21127281ef99101b6c8f79f6 *data/chem_bundles.rda
 4b5d1009c0e1f9d533e68d5984b3421c *data/other_bundles.rda
 8f32d9dd1df3a56f03208049a261bf60 *data/shared_aquatic.rda

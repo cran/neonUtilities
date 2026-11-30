@@ -1,6 +1,6 @@
 Package: neonUtilities
-Version: 4.1.0
-Date: 2026-11-17
+Version: 4.1.1
+Date: 2026-11-29
 Title: Utilities for Working with NEON Data
 Authors@R: c(person("Claire","Lunch",email="clunch@battelleecology.org",role=c("aut","cre","ctb")), person("Christine","Laney",role=c("aut","ctb")), person("Nathan","Mietkiewicz",role=c("aut","ctb")), person("Eric","Sokol",role=c("aut","ctb")), person("Kaelin","Cawley",role=c("aut","ctb")), person("NEON (National Ecological Observatory Network)", role="aut"))
 Description: NEON data packages can be accessed through the NEON Data Portal <https://www.neonscience.org>
@@ -21,7 +21,7 @@ Encoding: UTF-8
 LazyData: true
 Config/roxygen2/version: 8.1.0
 NeedsCompilation: no
-Packaged: 2026-11-18 15:15:44 UTC; clunch
+Packaged: 2026-11-30 15:26:19 UTC; clunch
 Author: Claire Lunch [aut, cre, ctb],
   Christine Laney [aut, ctb],
   Nathan Mietkiewicz [aut, ctb],
@@ -30,4 +30,4 @@ Author: Claire Lunch [aut, cre, ctb],
   NEON (National Ecological Observatory Network) [aut]
 Maintainer: Claire Lunch <clunch@battelleecology.org>
 Repository: CRAN
-Date/Publication: 2026-11-18 18:20:02 UTC
+Date/Publication: 2026-11-30 16:40:02 UTC
